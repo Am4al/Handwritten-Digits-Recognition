@@ -1,0 +1,16 @@
+# Backup files
+*.bak
+*~
+
+# Checkpoints and temporary files
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+.env/
+
+# Large archives or downloaded data
+*.zip
+*.tar.gz
