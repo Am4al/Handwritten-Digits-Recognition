@@ -137,8 +137,8 @@ Evaluated on the official **10,000-image holdout test partition**:
 ### Option 2: Local Jupyter Notebook
 ```bash
 # Clone the repository
-git clone <your-repo-url>
-cd <repo-folder>
+git clone <https://github.com/Am4al/Handwritten-Digits-Recognition.git>
+cd <Handwritten-Digits-Recognition>
 
 # Install dependencies
 pip install numpy pandas matplotlib seaborn scikit-learn tensorflow
