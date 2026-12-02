@@ -1,4 +1,4 @@
-# 🔢 PRCP-1002: Handwritten Digits Recognition
+# 🔢 Handwritten Digits Recognition
 
 An end-to-end Computer Vision and Machine Learning benchmark pipeline classifying handwritten digits ($0$–$9$) from the MNIST dataset using classical machine learning, non-linear kernel methods, and deep learning architectures (ANN & CNN).
 
@@ -137,8 +137,8 @@ Evaluated on the official **10,000-image holdout test partition**:
 ### Option 2: Local Jupyter Notebook
 ```bash
 # Clone the repository
-git clone <https://github.com/Am4al/Handwritten-Digits-Recognition.git>
-cd <Handwritten-Digits-Recognition>
+git clone https://github.com/Am4al/Handwritten-Digits-Recognition.git
+cd Handwritten-Digits-Recognition
 
 # Install dependencies
 pip install numpy pandas matplotlib seaborn scikit-learn tensorflow
