@@ -119,7 +119,6 @@ Evaluated on the official **10,000-image holdout test partition**:
 
 ```
 ├── Final_PRCP_1002_HandwrittenDigitsRecognition.ipynb   # Complete executed notebook (all models & outputs)
-├── PRCP-1002-HandwrittenDigits.docx                     # Official project problem statement
 ├── README.md                                            # Comprehensive project documentation
 └── .gitignore                                           # Excludes temporary, virtual env, and backup files
 ```
